@@ -9,7 +9,7 @@ const prisma = new PrismaClient();
 // Middlewares
 app.use(
   cors({
-    origin: "http://localhost:3000", // React frontend URL or any allowed origin
+    origin: "https://booking1-1-client.vercel.app/", // React frontend URL or any allowed origin
     credentials: true, // if you want to allow cookies/auth headers
   })
 );
